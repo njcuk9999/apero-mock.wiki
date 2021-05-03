@@ -81,7 +81,7 @@ cluster = SLURMCluster(
 The calculation function - connection to dask via `dask.array` how can we use this to call a full function
 not just get an array in chunks?
 
-```
+```python
 
 
 import dask.array as da
@@ -113,7 +113,7 @@ def print_pi_stats(size, pi, time_delta, num_workers):
 
 ```
 
-```
+```python
 from time import time, sleep
 
 In [ ]:
